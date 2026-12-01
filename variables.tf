@@ -1,7 +1,7 @@
 variable "org_prefix" {
   description = "Organization prefix used in resource naming."
   type        = string
-  default     = "acme"
+  default     = "sup"
 
   validation {
     condition     = can(regex("^[a-z0-9][a-z0-9-]{0,10}[a-z0-9]$", var.org_prefix))
